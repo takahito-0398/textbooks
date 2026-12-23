@@ -2,6 +2,7 @@ project:
   type: website
   output-dir: _site
   resources:
+    - tractatus/assets/tractatus-textbook-v4.pdf
     - CNAME
     - favicon.ico
     - site.webmanifest
@@ -13,6 +14,7 @@ project:
     - topological-k-theory/assets/topological-k-theory.pdf
     - topological-k-theory/assets/figures/*.png
   render:
+    - "tractatus/**/*.qmd"
     - "*.qmd"
     - "navier-stokes/**/*.qmd"
     - "buffer-overflow/**/*.qmd"
@@ -40,12 +42,28 @@ website:
   navbar:
     background: primary
     left:
+      - text: "論理哲学論考"
+        href: tractatus/index.qmd
       - text: "位相的K理論"
         href: topological-k-theory/index.qmd
     right:
       - icon: github
         href: "https://github.com/takahito-0398/textbooks"
   sidebar:
+  - id: tractatus
+    title: "論理哲学論考"
+    style: docked
+    collapse-level: 1
+    contents:
+      - tractatus/index.qmd
+      - tractatus/chapters/01-world.qmd
+      - tractatus/chapters/02-picture.qmd
+      - tractatus/chapters/03-thought.qmd
+      - tractatus/chapters/04-proposition.qmd
+      - tractatus/chapters/05-operation.qmd
+      - tractatus/chapters/06-limit.qmd
+      - tractatus/chapters/07-silence.qmd
+      - tractatus/appendix.qmd
   - id: navier-stokes
     title: "Navier-Stokes方程式を読む"
     style: docked

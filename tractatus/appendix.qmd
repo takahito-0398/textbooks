@@ -1,0 +1,61 @@
+---
+title: "原典・参考文献・索引"
+sidebar: tractatus
+---
+
+# 原典と参考文献
+
+**底本**　Ludwig Wittgenstein, *Tractatus Logico-Philosophicus*, Kegan Paul, Trench, Trubner & Co., 1922. ドイツ語本文と命題番号は [The Ludwig Wittgenstein Project の1922年版転写・固定版11292](https://www.wittgensteinproject.org/w/index.php?oldid=11292&title=Logisch-philosophische_Abhandlung) で確認した。[同プロジェクトの通常版](https://www.wittgensteinproject.org/w/index.php/Logisch-philosophische_Abhandlung) からも本文をたどれる。献辞・題辞・序文・注は526件の集計に含まない。
+
+**公開対照版**　[Project Gutenberg #5740 の独英版PDF](https://www.gutenberg.org/files/5740/5740-pdf.pdf) は、同じ1922年刊のドイツ語本文と英訳を収める。独文はPDFの後半にある。4.442の真理値列と6.1203の記号・図式にも使える。本書の図2は、6.1203の最後の代入を読みやすく描き直したものである。
+
+**版と番号**　P. M. S. Hacker, [“Introduction”](https://www.cambridge.org/core/books/abs/tractatus-logicophilosophicus/introduction/75641FB98A4FE5FF3FB7E2498AD2C7D6), in *Tractatus Logico-Philosophicus*, Centenary Edition, ed. Luciano Bazzocchi, Anthem Press, 2021, pp. 1–24。公開されている番号付けの節を参照。分岐を可視化した別の配列は、David G. Stern 編ほか、[“Tractatus Logico-Philosophicus: Three Parallel Tree-Structured Editions”](https://www.nordicwittgensteinreview.com/article/view/3677), *Nordic Wittgenstein Review* 11, 2023 の案内を参照。
+
+**全体の解釈**　Anat Biletzki and Anat Matar, [“Ludwig Wittgenstein”](https://plato.stanford.edu/entries/wittgenstein/), *Stanford Encyclopedia of Philosophy*, §2.1–2.4。像、論理の構造、語る／示す、はしごを読む際の解釈対立を参照。
+
+**はしごの解釈**　James Conant and Cora Diamond, [“On Reading the Tractatus Resolutely: Reply to Meredith Williams and Peter Sullivan”](https://static.hum.uchicago.edu/philosophy/conant/03ConantDiamond.pdf)。公開著者稿の導入部と、語りえない真理や解明をめぐる箇所を参照。
+
+**訳と図表**　中心命題と明示した抄訳はドイツ語をもとにした独自訳。他の命題欄は読解のための要旨である。既刊日本語訳の転載条件は確認できていない。図と真理表は本書の説明用に作成した。
+
+# 訳語と参照箇所
+
+| 用語 | この本での用法 | 原著の参照箇所 |
+|---|---|---|
+| 事実（Tatsache） | 実際に成り立っていること。2.06では負の事実も扱う。 | 1.1、2、2.06 |
+| 事態（Sachverhalt） | 成立または不成立を問える対象の結合。 | 2.01、2.04–2.063 |
+| 状況（Sachlage） | 像が表す可能な配置。それぞれの事態の成立・不成立の組合せを含みうる。 | 2.11、2.202、4.031 |
+| 対象（Gegenstand） | 一つの事態の構成要素。完全分析では名前の指す項。 | 2.02、2.0272、3.203 |
+| 構造（Struktur）と形式（Form） | 具体的な結びつきと、その結びつきが可能であるための条件。 | 2.032–2.033、2.15 |
+| 像（Bild） | 自分の諸要素と対象の対応によって状況を表す構造。 | 2.1–2.225 |
+| 意味（Sinn） | 像が提示する可能性。命題では何が成立したら真かに現れる。 | 2.221、3.3、4.024 |
+| 意義・指示（Bedeutung） | 名前が指す対象、または記号に与えられた指示上の用法。 | 3.203、3.3、5.4733 |
+| 有意味（sinnvoll） | どの状況で真となるかが定まっている命題の性格。 | 4、4.024 |
+| 意味を欠く（sinnlos） | 恒真式・矛盾式のように、体系内の働きはありながら個々の事実を選別しないこと。 | 4.461–4.462 |
+| ナンセンス（unsinnig） | 出来事の成否を述べるための記号の用法が確定していないことなどに対する診断。 | 4.003、5.4733、6.53–6.54 |
+| 語る（sagen）／示す（zeigen） | 事実について成立を述べることと、形式が記号の使用に現れること。 | 4.022、4.12–4.1212 |
+
+# 主題索引
+
+原著番号を左側に、命題欄を掲載する教材PDFのページを右側に示す。教材ページを選ぶと、当該ページの関連命題へ移動する。
+
+| 主題 | 原著の参照箇所 | 第4版PDF |
+|---|---|---|
+| ア・プリオリ | 2.225、3.04–3.05、5.133、6.113、6.33 | [13](assets/tractatus-textbook-v4.pdf#page=13)、[15](assets/tractatus-textbook-v4.pdf#page=15)、[31](assets/tractatus-textbook-v4.pdf#page=31)、[42](assets/tractatus-textbook-v4.pdf#page=42)、[46](assets/tractatus-textbook-v4.pdf#page=46) |
+| 因果・帰納 | 5.135–5.1363、6.31–6.37 | [31](assets/tractatus-textbook-v4.pdf#page=31)、[46](assets/tractatus-textbook-v4.pdf#page=46) |
+| 完全な分析 | 2.02–2.0212、3.201–3.263、4.221、5.557 | [9](assets/tractatus-textbook-v4.pdf#page=9)、[17](assets/tractatus-textbook-v4.pdf#page=17)、[25](assets/tractatus-textbook-v4.pdf#page=25)、[38](assets/tractatus-textbook-v4.pdf#page=38) |
+| 記号とシンボル | 3.31–3.328、5.4733 | [18](assets/tractatus-textbook-v4.pdf#page=18)、[35](assets/tractatus-textbook-v4.pdf#page=35) |
+| 確率 | 5.1、5.15–5.156 | [30](assets/tractatus-textbook-v4.pdf#page=30)、[31](assets/tractatus-textbook-v4.pdf#page=31) |
+| 恒真式と矛盾式 | 4.46–4.4661、5.142–5.143、6.1–6.13 | [26](assets/tractatus-textbook-v4.pdf#page=26)、[27](assets/tractatus-textbook-v4.pdf#page=27)、[31](assets/tractatus-textbook-v4.pdf#page=31)、[42](assets/tractatus-textbook-v4.pdf#page=42)、[43](assets/tractatus-textbook-v4.pdf#page=43)、[44](assets/tractatus-textbook-v4.pdf#page=44)、[45](assets/tractatus-textbook-v4.pdf#page=45) |
+| 真理引数と真理値 | 4.31、4.442、5、5.01–5.02 | [26](assets/tractatus-textbook-v4.pdf#page=26)、[30](assets/tractatus-textbook-v4.pdf#page=30) |
+| 投射と命題記号 | 3.11–3.14、3.1432、4.0141 | [16](assets/tractatus-textbook-v4.pdf#page=16)、[21](assets/tractatus-textbook-v4.pdf#page=21) |
+| 同時否定 N | 5.5–5.52、6–6.01 | [35](assets/tractatus-textbook-v4.pdf#page=35)、[36](assets/tractatus-textbook-v4.pdf#page=36)、[37](assets/tractatus-textbook-v4.pdf#page=37)、[41](assets/tractatus-textbook-v4.pdf#page=41) |
+| 独我論と主体 | 5.6–5.641、6.423、6.43 | [39](assets/tractatus-textbook-v4.pdf#page=39)、[47](assets/tractatus-textbook-v4.pdf#page=47) |
+| 一般性と同一性 | 4.0411、4.126–4.1274、5.52–5.5352 | [22](assets/tractatus-textbook-v4.pdf#page=22)、[25](assets/tractatus-textbook-v4.pdf#page=25)、[37](assets/tractatus-textbook-v4.pdf#page=37) |
+| 数・数学 | 5.2522、6.02–6.031、6.2–6.241 | [32](assets/tractatus-textbook-v4.pdf#page=32)、[41](assets/tractatus-textbook-v4.pdf#page=41)、[45](assets/tractatus-textbook-v4.pdf#page=45)、[46](assets/tractatus-textbook-v4.pdf#page=46) |
+| 自然科学 | 4.11–4.113、6.3–6.3751、6.52 | [23](assets/tractatus-textbook-v4.pdf#page=23)、[46](assets/tractatus-textbook-v4.pdf#page=46)、[47](assets/tractatus-textbook-v4.pdf#page=47)、[49](assets/tractatus-textbook-v4.pdf#page=49) |
+| はしご | 4.112、6.522–6.54、7 | [23](assets/tractatus-textbook-v4.pdf#page=23)、[49](assets/tractatus-textbook-v4.pdf#page=49)、[51](assets/tractatus-textbook-v4.pdf#page=51) |
+| 生の問題とその消失 | 6.5、6.52–6.522、7 | [49](assets/tractatus-textbook-v4.pdf#page=49)、[51](assets/tractatus-textbook-v4.pdf#page=51) |
+| 必要性と偶然性 | 1.21、5.133–5.1363、6.37–6.42 | [6](assets/tractatus-textbook-v4.pdf#page=6)、[31](assets/tractatus-textbook-v4.pdf#page=31)、[46](assets/tractatus-textbook-v4.pdf#page=46)、[47](assets/tractatus-textbook-v4.pdf#page=47) |
+| 要素命題 | 4.21–4.28、5.01、5.55–5.5571 | [25](assets/tractatus-textbook-v4.pdf#page=25)、[26](assets/tractatus-textbook-v4.pdf#page=26)、[30](assets/tractatus-textbook-v4.pdf#page=30)、[38](assets/tractatus-textbook-v4.pdf#page=38) |
+| 倫理・美学 | 6.4–6.45 | [47](assets/tractatus-textbook-v4.pdf#page=47)、[48](assets/tractatus-textbook-v4.pdf#page=48) |
+| 論理形式 | 2.17–2.2、3.327、4.12–4.1252、6.12–6.13 | [12](assets/tractatus-textbook-v4.pdf#page=12)、[18](assets/tractatus-textbook-v4.pdf#page=18)、[23](assets/tractatus-textbook-v4.pdf#page=23)、[24](assets/tractatus-textbook-v4.pdf#page=24)、[25](assets/tractatus-textbook-v4.pdf#page=25)、[42](assets/tractatus-textbook-v4.pdf#page=42)、[43](assets/tractatus-textbook-v4.pdf#page=43)、[44](assets/tractatus-textbook-v4.pdf#page=44)、[45](assets/tractatus-textbook-v4.pdf#page=45) |
